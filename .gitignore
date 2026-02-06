@@ -39,3 +39,10 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# generated data
+output_excel/
+ipc_2026.json
+scraper.log
+scripts/page_preview.png
+scripts/page_content.html
